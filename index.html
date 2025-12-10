@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitur Sederhana Web</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        h2 {
+            margin-top: 40px;
+        }
+        button {
+            padding: 8px 15px;
+            margin-top: 5px;
+            cursor: pointer;
+        }
+        #kotakTeks {
+            display: none;
+            padding: 10px;
+            background: #eee;
+            width: 200px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Program Fitur Sederhana</h1>
+
+    <!-- 1. Mengubah Warna Background -->
+    <h2>1. Mengubah Warna Background</h2>
+    <button onclick="document.body.style.background='lightblue'">
+        Ubah Warna Jadi Biru
+    </button>
+    <button onclick="document.body.style.background='white'">
+        Kembalikan Warna
+    </button>
+
+    <!-- 2. Alert Tombol -->
+    <h2>2. Alert Tombol</h2>
+    <button onclick="alert('Halo Bapak Syam 😅🙏🏻')">
+        Tampilkan Alert
+    </button>
+
+    <!-- 3. Menampilkan Teks Tersembunyi -->
+    <h2>3. Menampilkan Teks Tersembunyi</h2>
+    <button onclick="document.getElementById('kotakTeks').style.display='block'">
+        Tampilkan Teks
+    </button>
+    <div id="kotakTeks">Ini adalah teks yang tersembunyi</div>
+
+    <!-- 4. Jam Sederhana -->
+    <h2>4. Jam Sederhana</h2>
+    <button onclick="document.getElementById('jam').innerHTML = new Date();">
+        Tampilkan Jam
+    </button>
+    <p id="jam"></p>
+
+    <!-- 5. Ganti Gambar Sederhana -->
+<h2>5. Ganti Gambar Sederhana</h2>
+
+<img id="gambar" src="foto1.jpg" width="100">
+<h3 id="teksGambar">Foto yang salah</h3>
+<br>
+
+<button onclick="ubahGambar()">Ganti Gambar</button>
+<button onclick="kembalikanGambar()">Kembalikan Gambar</button>
+
+<script>
+function ubahGambar() {
+    document.getElementById('gambar').src = 'foto2.jpg';
+    document.getElementById('teksGambar').innerHTML = 'Foto yang benar 😁';
+}
+
+function kembalikanGambar() {
+    document.getElementById('gambar').src = 'foto1.jpg';
+    document.getElementById('teksGambar').innerHTML = 'Foto yang salah';
+}
+</script>
+
+
+</body>
+</html>
